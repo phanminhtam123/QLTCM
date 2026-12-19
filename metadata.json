@@ -1,0 +1,6 @@
+{
+  "name": "Quản lý Chuyên môn",
+  "description": "Ứng dụng quản lý hồ sơ tổ chuyên môn trường học: đăng nhập theo vai trò Tổ trưởng CM và Thành viên, quản lý lớp dạy, kiêm nhiệm, họp tổ, kiểm tra, dự giờ và hành chính với nhiều tùy chọn giao diện.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
